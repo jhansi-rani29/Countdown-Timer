@@ -1,0 +1,40 @@
+body{
+    text-align: center;
+    background:linear-gradient(135deg,#f1e5ac);
+}
+h1{
+    text-align: center;
+    font-family:'trebuchet ms',sans-serif;
+    letter-spacing:1px;;
+    margin-bottom:30px;
+}
+button{
+    background-color: #0e1a53;
+    color:white;
+    text-align: center;
+    padding:5px;
+    height: 40px;
+    width: 80px;
+    border:none;
+    border-radius: 12px;
+    border:2px solid #4a6d8c;
+    box-shadow:2px 2px 5px rgba(0,0,0,0.3)
+}
+button:hover{
+    background-color: #39478a ;
+    opacity:1;
+    cursor:pointer;
+}
+input{
+    background-color:#dfdfd7;
+    border:none;
+    width:310px;
+    height:25px ;
+    padding:5px;
+}
+p{
+    font-size:18px;
+    font-family:'trebuchet ms',sans-serif;
+    letter-spacing:1px;
+    font-weight:bold;
+}
